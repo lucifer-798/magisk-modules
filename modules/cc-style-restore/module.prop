@@ -1,0 +1,6 @@
+id=cc_style_restore
+name=CC Style Restore (POCO C75)
+version=v1.3
+versionCode=3
+author=Lisa
+description=Finalizes the control center fix: bakes the restored ROM visual tier and blur values in as the permanent state, so the module can be uninstalled afterwards and the menu stays. Built for POCO C75 (lake) only.

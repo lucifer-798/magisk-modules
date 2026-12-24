@@ -1,0 +1,16 @@
+# Low-memory killer: be less aggressive killing foreground/heavy apps
+ro.lmk.kill_heaviest_task=false
+ro.lmk.kill_timeout_ms=200
+ro.lmk.use_minfree_levels=true
+ro.lmk.low=1001
+ro.lmk.medium=800
+ro.lmk.critical=0
+ro.lmk.critical_upgrade=false
+# Larger HWUI caches -> fewer GPU re-uploads and stalls
+ro.hwui.texture_cache_size=96
+ro.hwui.layer_cache_size=64
+ro.hwui.path_cache_size=32
+ro.hwui.gradient_cache_size=2
+ro.hwui.drop_shadow_cache_size=8
+# Keep animations off the GPU critical path in games
+persist.sys.NV_FPSLIMIT=0

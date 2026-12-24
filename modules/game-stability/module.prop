@@ -1,0 +1,6 @@
+id=game_stability
+name=Game Stability - Anti Crash (POCO C75)
+version=v1.0
+versionCode=1
+author=Lisa
+description=Reduces game crashes: protects game process from low-memory kills, enables ZRAM swap, larger GPU caches. No thermal disabling, no GPU overclock.
