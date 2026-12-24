@@ -2,5 +2,5 @@ id=refresh120_lock
 name=120Hz Lock Clean - POCO C75 (lake)
 version=v2.4
 versionCode=24
-author=Lisa
+author=lucifer-798
 description=Locks panel at real 120Hz: AOSP system keys + Xiaomi secure keys (miui_refresh_rate, user_refresh_rate) + PowerKeeper game override broadcast. No SurfaceFlinger or renderer props. Action button shows status and reapplies; uninstall restores originals.

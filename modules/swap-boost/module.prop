@@ -2,5 +2,5 @@ id=swap_boost
 name=Swap Boost - Storage Overflow RAM (POCO C75)
 version=v1.0
 versionCode=1
-author=Lisa
+author=lucifer-798
 description=Overflow swap file on internal storage for when RAM runs out. Sits behind ZRAM, only catches what ZRAM cannot hold. Clean removal deletes the file and restores prior values.
